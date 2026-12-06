@@ -1,0 +1,2 @@
+,num_frames,num_objects,num_matches,num_switches,num_false_positives,num_misses,precision,recall,mota,idf1
+TUD-Campus,71,359,240,6,15,113,0.9425287356321839,0.6852367688022284,0.6267409470752089,0.6064516129032258

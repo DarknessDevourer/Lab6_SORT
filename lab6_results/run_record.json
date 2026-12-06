@@ -1,0 +1,45 @@
+{
+  "student": "Bohdan Kristin",
+  "group": "FB-35",
+  "source_commit": "2236dff5019565958b84df7d871d41cc1db58ac7",
+  "settings": {
+    "max_age": 1,
+    "min_hits": 3,
+    "iou_threshold": 0.3
+  },
+  "frames": 71,
+  "detection_rows": 321,
+  "output_rows": 261,
+  "cli_return_code": 0,
+  "cli_api_equal_with_rounding": true,
+  "checks": {
+    "IoU: identical and separate boxes": "passed",
+    "Frame without detections": "passed",
+    "One moving object keeps its ID": "passed",
+    "One missed frame retained; second missed frame deletes track": "passed"
+  },
+  "evaluation": {
+    "num_frames": 71.0,
+    "num_objects": 359.0,
+    "num_matches": 240.0,
+    "num_switches": 6.0,
+    "num_false_positives": 15.0,
+    "num_misses": 113.0,
+    "precision": 0.9425287356321839,
+    "recall": 0.6852367688022284,
+    "mota": 0.6267409470752089,
+    "idf1": 0.6064516129032258
+  },
+  "python": "3.12.16",
+  "student_repository": "https://github.com/DarknessDevourer/Lab6_SORT",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "Pillow": "13.0.0",
+    "scikit-image": "0.25.2",
+    "filterpy": "1.4.5",
+    "motmetrics": "1.4.0"
+  }
+}

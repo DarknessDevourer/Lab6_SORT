@@ -1,0 +1,3 @@
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/f95fb06a639d/output/lab6_open_source/lab6_runtime/sort_notebook.py --seq_path /workspace/scratch/f95fb06a639d/output/lab6_open_source/lab6_runtime/upstream/data --phase train --max_age 1 --min_hits 3 --iou_threshold 0.3
+Processing TUD-Campus.
+Total Tracking took: 0.031 seconds for 71 frames or 2325.6 FPS
